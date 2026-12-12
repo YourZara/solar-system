@@ -4,7 +4,7 @@ A real-3D solar system you can explore in the browser — planets in their actua
 positions for any date, with a time machine, a guided tour, and a sky full of
 stars and constellations.
 
-**Live demo:** https://yourzara.github.io/solar-system/
+**Live demo:** https://solar.myzara.us.ci/
 
 [![Main Developer](https://img.shields.io/badge/Main_Developer-Jagdish_Sah-d9b36a?style=for-the-badge)](https://jagdishsah.com.np)
 

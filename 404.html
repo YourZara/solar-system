@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>404 — The Solar System</title>
+<link rel="icon" href="/assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<style>
+  :root { --bg: #05060a; --accent: #d9b36a; --accent2: #ffd166; --ink: #f2efe6; --muted: #8c8878; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh; display: grid; place-items: center; padding: 32px 20px;
+    background: radial-gradient(ellipse 60% 50% at 50% 0%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 70%), var(--bg);
+    color: var(--ink); font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    text-align: center;
+  }
+  .wrap { max-width: 560px; }
+  .code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: clamp(4.5rem, 18vw, 8rem);
+    line-height: 1; font-weight: 700; letter-spacing: -0.04em;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  h1 { font-size: clamp(1.25rem, 4vw, 1.7rem); font-weight: 600; margin: 14px 0 10px; }
+  p { color: var(--muted); line-height: 1.6; margin-bottom: 28px; }
+  .links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  a {
+    display: inline-block; padding: 12px 22px; border-radius: 999px; font-size: 0.94rem; font-weight: 600;
+    text-decoration: none; transition: transform .15s ease, opacity .15s ease;
+  }
+  a:hover { transform: translateY(-2px); }
+  .primary { background: var(--accent); color: #05060a; }
+  .ghost { border: 1px solid color-mix(in srgb, var(--ink) 22%, transparent); color: var(--ink); }
+  footer { margin-top: 40px; font-size: 0.78rem; color: var(--muted); letter-spacing: 0.04em; }
+  footer a { padding: 0; font-weight: 400; color: var(--accent); text-decoration: underline; }
+  @media (prefers-reduced-motion: reduce) { a { transition: none; } }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="code">404</div>
+    <h1>This body isn't in the ephemeris.</h1>
+    <p>The address may have moved, or it never existed on solar.myzara.us.ci.</p>
+    <div class="links">
+      <a class="primary" href="/">Go home</a>
+      <a class="ghost" href="https://myzara.us.ci/">All of Zara's work</a>
+    </div>
+    <footer>The Solar System · <a href="https://myzara.us.ci/">myzara.us.ci</a></footer>
+  </main>
+</body>
+</html>
