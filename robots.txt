@@ -1,0 +1,5 @@
+# robots.txt — solar.myzara.us.ci
+User-agent: *
+Allow: /
+
+Sitemap: https://solar.myzara.us.ci/sitemap.xml

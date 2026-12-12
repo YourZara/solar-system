@@ -15,7 +15,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Solar System</title>
+<title>The Solar System — real-time 3D orrery</title>
+<meta name="description" content="Explore a real-3D solar system in your browser: true planet positions for any date, a time machine, guided tour, constellations and a live sky.">
+<meta name="theme-color" content="#05060a">
+<meta property="og:title" content="The Solar System">
+<meta property="og:description" content="Travel to any date and see where the planets really were.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -48,16 +52,38 @@
   <button type="button" data-toggle="grid">Grid</button>
   <button type="button" data-toggle="trueScale">True scale</button>
   <button type="button" data-toggle="belts" class="on">Belts</button>
+  <button type="button" data-toggle="trace" title="Trace orbits: click bodies to leave trails (X)">Trace</button>
   <button type="button" data-toggle="sound">Sound</button>
   <button type="button" id="btn-home" title="Reset view (Home)">⌂</button>
+  <button type="button" id="btn-shot" title="Save screenshot (P)" aria-label="Save screenshot">📷</button>
+  <button type="button" id="btn-share" title="Copy a link to this date and body" aria-label="Copy share link">🔗</button>
   <button type="button" id="btn-info" title="Credits and replay">ⓘ</button>
 </div>
 
 <div id="time-controls" class="hud" role="toolbar" aria-label="Time controls">
-  <button type="button" id="btn-pause" title="Pause / play (Space later)">⏸</button>
-  <button type="button" id="btn-slower" title="Slower" aria-label="Slower">‹</button>
+  <button type="button" id="btn-pause" title="Pause / play (Space)" aria-label="Pause or play">⏸</button>
+  <button type="button" id="btn-reverse" title="Reverse time (R)" aria-label="Reverse time">⇄</button>
+  <button type="button" id="btn-slower" title="Slower (,)" aria-label="Slower">‹</button>
   <span id="speed-label">1 day/s</span>
-  <button type="button" id="btn-faster" title="Faster" aria-label="Faster">›</button>
+  <button type="button" id="btn-faster" title="Faster (.)" aria-label="Faster">›</button>
+</div>
+
+<div id="trail-panel" class="hud" aria-label="Motion tracer">
+  <div class="tp-title">Motion tracer</div>
+  <p class="tp-hint">1. Click a body (e.g. Earth): it becomes the fixed centre. 2. Click others (e.g. Mars): their paths are traced as seen from it. Press play.</p>
+  <div id="tr-centre"></div>
+  <div id="tr-list"></div>
+  <div class="tp-row">
+    <button type="button" id="tr-stars" class="chip" title="Show every bright star's precession path">✦ Star paths</button>
+    <button type="button" id="tr-clear" class="chip" title="Remove all trails (Shift+X)">Clear</button>
+  </div>
+  <div class="tp-row">
+    <button type="button" id="tr-save" class="chip" title="Save to this browser">Save</button>
+    <button type="button" id="tr-load" class="chip" title="Load from this browser">Load</button>
+    <button type="button" id="tr-export" class="chip" title="Download as JSON">Export</button>
+    <button type="button" id="tr-import" class="chip" title="Load a JSON file">Import</button>
+  </div>
+  <input type="file" id="tr-file" accept="application/json" hidden>
 </div>
 
 <div id="body-strip" class="hud" role="toolbar" aria-label="Bodies"></div>
@@ -81,6 +107,17 @@
   <h2 style="margin-top:12px">Chapters</h2>
   <p style="margin-bottom:6px">Guided tour of what’s here:</p>
   <div id="chapters-list" style="display:flex;flex-direction:column;gap:4px;margin-bottom:8px"></div>
+
+  <h2 style="margin-top:12px">Keyboard</h2>
+  <div class="kbd-grid">
+    <span><kbd>Space</kbd> pause</span><span><kbd>R</kbd> reverse time</span>
+    <span><kbd>,</kbd> <kbd>.</kbd> speed</span><span><kbd>←</kbd> <kbd>→</kbd> bodies</span>
+    <span><kbd>L</kbd> labels</span><span><kbd>O</kbd> orbits</span>
+    <span><kbd>C</kbd> constellations</span><span><kbd>G</kbd> grid</span>
+    <span><kbd>T</kbd> true scale</span><span><kbd>B</kbd> belts</span>
+    <span><kbd>P</kbd> screenshot</span><span><kbd>X</kbd> trace · <kbd>⇧X</kbd> clear</span>
+    <span><kbd>H</kbd> home</span><span><kbd>?</kbd> this panel</span>
+  </div>
 
   <details style="margin-top:8px">
     <summary style="cursor:pointer;color:var(--accent);font-size:12px">Read full guide</summary>
@@ -141,6 +178,6 @@ try a current Chrome, Firefox, Edge or Safari.</p></div>
 }
 </script>
 
-<script type="module" src="app.js"></script>
+<script type="module" src="src/main.js"></script>
 </body>
 </html>
