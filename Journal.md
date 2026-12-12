@@ -173,4 +173,12 @@ fault — it predates this work and was reproduced on the baseline first.
 Not driven in a browser yet: tracer clicks, star-path clicks, the screenshot
 capture, and clipboard copy. Those belong to the deferred browser pass. Not
 pushed and not merged into `Refactor`.
+| 2026-12-12 | Attribution | index.html, style.css | Credit link to the main developer's site (jagdishsah.com.np) in the wordmark HUD and as the first entry in the ⓘ credits list | +8 | -0 |
+| 2026-12-12 | Attribution | README.md, CREDITS.md | Main Developer badge, author line, and Author section pointing at jagdishsah.com.np | +11 | -0 |
+
+Attribution verified 2026-12-12: served over `python3 -m http.server`; the
+served markup contains both credit anchors; no JS, test, or asset changes.
+Note: `npm test` (`node --test tests/`) fails on Node 24 with MODULE_NOT_FOUND
+before any test runs — pre-existing and unrelated to this change;
+`node --test tests/*.test.js` passes 47/47.
 

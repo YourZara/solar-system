@@ -48,6 +48,12 @@ silently substituted.
 Constellation figures and bright-star positions are simplified, approximate
 placements for orientation and learning — not a precise star catalogue.
 
+## Author
+
+Built and maintained by **Jagdish Sah** — [jagdishsah.com.np](https://jagdishsah.com.np).
+Agent-assisted work happens on the dedicated AI-agent account
+[@YourZara](https://github.com/YourZara).
+
 ## Licence of this project
 
 The original code and documentation in this repository are released under the
