@@ -65,3 +65,10 @@ Fix verified 2026-11-15 in headless Brave: after hoisting, `?tour=0`, `?body=hal
 Cursor zoom: verified against the pinned three.js 0.187 OrbitControls source
 (`zoomToCursor` supports wheel and pinch midpoint) and by `node --check` on
 app.js. Full browser runtime check deferred to respect the data-saver limit.
+| 2026-12-12 | Attribution | index.html, style.css | Credit link to the main developer's site (jagdishsah.com.np) in the wordmark HUD and as the first entry in the ⓘ credits list | +8 | -0 |
+| 2026-12-12 | Attribution | README.md, CREDITS.md | Main Developer badge, author line, and Author section pointing at jagdishsah.com.np | +11 | -0 |
+
+Attribution verified 2026-12-12: served over `python3 -m http.server`; HTML
+parses with balanced tags and both credit anchors present in the served markup;
+`node --check app.js` clean (no JS changed); no new external assets, so the
+first-open data budget is unchanged.

@@ -6,6 +6,10 @@ stars and constellations.
 
 **Live demo:** https://yourzara.github.io/solar-system/
 
+[![Main Developer](https://img.shields.io/badge/Main_Developer-Jagdish_Sah-d9b36a?style=for-the-badge)](https://jagdishsah.com.np)
+
+Built by **[Jagdish Sah](https://jagdishsah.com.np)** — main site: **[jagdishsah.com.np](https://jagdishsah.com.np)**. Extra accounts are used for experiments; [@YourZara](https://github.com/YourZara) is the AI-agent account where agent-assisted development happens.
+
 ---
 
 ## What it is
@@ -77,6 +81,7 @@ The ~9.7 MB of libraries and textures are browser-cached afterwards.
 ## Credits and licence
 
 - Code: **MIT** — see [LICENSE](LICENSE).
+- Author and main developer: **Jagdish Sah** — [jagdishsah.com.np](https://jagdishsah.com.np).
 - Libraries: three.js (MIT), astronomy-engine (MIT).
 - Textures: Solar System Scope (CC BY 4.0) via Wikimedia Commons.
 - Full attribution and data sources: [CREDITS.md](CREDITS.md).
